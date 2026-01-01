@@ -1,0 +1,89 @@
+.card {
+  position: relative;
+  padding: 2rem 1.5rem;
+  border-radius: 1rem;
+  background: white;
+  border: 3px solid transparent;
+  transition: all 0.2s ease;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.card.active {
+  background: var(--color-active);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  transform: scale(1.02);
+  animation: pulse 1.4s ease-in-out infinite;
+}
+
+.card.inactive {
+  opacity: 0.6;
+  pointer-events: none;
+  background: var(--color-inactive);
+}
+
+.card.eliminated {
+  background: var(--color-eliminated);
+  color: white;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.time {
+  font-size: 3.5rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.name {
+  font-size: 1rem;
+  text-align: right;
+  opacity: 0.8;
+  font-weight: 500;
+}
+
+.card.active .name {
+  opacity: 0.9;
+}
+
+.card.eliminated .time {
+  opacity: 0.5;
+}
+
+.eliminatedLabel {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  opacity: 0.9;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    border-color: transparent;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  }
+  50% {
+    border-color: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), 0 0 0 4px rgba(255, 255, 255, 0.2);
+  }
+}
+
+@media (min-width: 768px) {
+  .card {
+    padding: 2.5rem 2rem;
+  }
+  
+  .time {
+    font-size: 4rem;
+  }
+}

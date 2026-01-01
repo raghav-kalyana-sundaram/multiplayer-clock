@@ -1,0 +1,3 @@
+export const TAP_DEBOUNCE_MS = 150;
+export const TICK_UPDATE_INTERVAL_MS = 100;
+export const PULSE_ANIMATION_DURATION_S = 1.4;

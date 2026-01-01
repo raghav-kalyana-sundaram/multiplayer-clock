@@ -1,0 +1,50 @@
+.controls {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.button {
+  flex: 1;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  border: 2px solid transparent;
+}
+
+.pauseButton {
+  background: #ffc107;
+  color: #1a1a1a;
+}
+
+.resumeButton {
+  background: #4caf50;
+  color: white;
+}
+
+.resetButton {
+  background: #f44336;
+  color: white;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+@media (min-width: 768px) {
+  .button {
+    padding: 1.125rem;
+    font-size: 1.125rem;
+  }
+}
